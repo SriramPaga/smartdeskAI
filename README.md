@@ -1,0 +1,2 @@
+# smartdeskAI
+mca Mini project
