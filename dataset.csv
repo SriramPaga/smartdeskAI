@@ -1,0 +1,13 @@
+text,category,priority
+wifi not working,Network,High
+internet disconnected,Network,High
+router problem,Network,Medium
+printer not working,Hardware,Medium
+keyboard not responding,Hardware,Low
+screen flickering,Hardware,Medium
+cannot login,Access,High
+password reset,Access,Medium
+account locked,Access,High
+software crash,Software,High
+app not opening,Software,Medium
+system update failed,Software,Medium
